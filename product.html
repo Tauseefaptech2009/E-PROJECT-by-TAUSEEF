@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Page - Diary & Calendar Hub</title>
+
+  <!-- Bootstrap CSS (Official CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+  <style>
+    /* ===== General Page Styling ===== */
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f9fa;
+      color: #333;
+    }
+
+    /* ===== Navbar Styling ===== */
+    .navbar-custom {
+      background-color: #2c3e50;
+    }
+
+    .navbar-custom .navbar-brand,
+    .navbar-custom .nav-link {
+      color: #ffffff !important;
+    }
+
+    .navbar-custom .nav-link:hover {
+      color: #ffd166 !important;
+    }
+
+    /* ===== Page Header ===== */
+    .page-header {
+      background-color: #ffffff;
+      padding: 40px 0 20px;
+    }
+
+    .section-title {
+      font-weight: bold;
+      color: #2c3e50;
+    }
+
+    /* ===== Product Card Styling ===== */
+    .product-card {
+      border: none;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+      transition: transform 0.2s ease;
+      height: 100%;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .product-card img {
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .price-tag {
+      font-weight: bold;
+      color: #198754;
+      font-size: 1.1rem;
+    }
+
+    .btn-custom {
+      background-color: #2c3e50;
+      color: white;
+      border: none;
+    }
+
+    .btn-custom:hover {
+      background-color: #1a252f;
+      color: white;
+    }
+
+    /* ===== Footer Styling ===== */
+    footer {
+      background-color: #2c3e50;
+      color: white;
+      padding: 20px 0;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-custom">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Diary & Calendar Hub</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="product.html">Product</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About Us</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== Page Header ===== -->
+  <section class="page-header">
+    <div class="container text-center">
+      <h1 class="section-title">Our Products</h1>
+      <p class="text-muted mb-0">Browse our collection of diaries, journals, books, and calendars</p>
+    </div>
+  </section>
+
+  <!-- ===== Products Section ===== -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-4">
+
+        <!-- Product 1 -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card product-card">
+            <img src="book 1.jpg" class="card-img-top" alt="Diary notebook">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Classic Diary</h5>
+              <p class="price-tag mb-2">PKR 850</p>
+              <p class="card-text">A simple diary for daily notes and personal writing.</p>
+              <button class="btn btn-custom mt-auto" data-bs-toggle="modal" data-bs-target="#productModal1">Read More</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card product-card">
+            <img src="book 2.jpg" class="card-img-top" alt="Open book journal">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Premium Journal</h5>
+              <p class="price-tag mb-2">PKR 1,250</p>
+              <p class="card-text">A premium journal with smooth pages for neat writing.</p>
+              <button class="btn btn-custom mt-auto" data-bs-toggle="modal" data-bs-target="#productModal2">Read More</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card product-card">
+            <img src="calender 1.jpg" class="card-img-top" alt="Desk calendar">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Desk Calendar</h5>
+              <p class="price-tag mb-2">PKR 650</p>
+              <p class="card-text">A neat desk calendar to manage your month easily.</p>
+              <button class="btn btn-custom mt-auto" data-bs-toggle="modal" data-bs-target="#productModal3">Read More</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card product-card">
+            <img src="book 4.jpg" class="card-img-top" alt="Notebook planner">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Planner Book</h5>
+              <p class="price-tag mb-2">PKR 1,100</p>
+              <p class="card-text">A useful planner book for study, work, and goals.</p>
+              <button class="btn btn-custom mt-auto" data-bs-toggle="modal" data-bs-target="#productModal4">Read More</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card product-card">
+            <img src="book 5.jpg" class="card-img-top" alt="Hardcover diary">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Hardcover Diary</h5>
+              <p class="price-tag mb-2">PKR 950</p>
+              <p class="card-text">A strong hardcover diary with a classic look.</p>
+              <button class="btn btn-custom mt-auto" data-bs-toggle="modal" data-bs-target="#productModal5">Read More</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card product-card">
+            <img src="book 3.jpg" class="card-img-top" alt="Spiral notebook book">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Spiral Notebook</h5>
+              <p class="price-tag mb-2">PKR 780</p>
+              <p class="card-text">A simple spiral notebook for study and daily notes.</p>
+              <button class="btn btn-custom mt-auto" data-bs-toggle="modal" data-bs-target="#productModal6">Read More</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 7 -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card product-card">
+            <img src="calender 4.jpg" class="card-img-top" alt="Wall calendar">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">aesthetic Calendar</h5>
+              <p class="price-tag mb-2">PKR 700</p>
+              <p class="card-text">A clean wall calendar for home or office use.</p>
+              <button class="btn btn-custom mt-auto" data-bs-toggle="modal" data-bs-target="#productModal7">Read More</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 8 -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card product-card">
+            <img src="calender 3.jpg" class="card-img-top" alt="Book journal">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">classic calender</h5>
+              <p class="price-tag mb-2">PKR 1,300</p>
+              <p class="card-text">A handy journal for students and organized note-taking.</p>
+              <button class="btn btn-custom mt-auto" data-bs-toggle="modal" data-bs-target="#productModal8">Read More</button>
+            </div>
+          </div>
+        </div>
+
+   <div class="col-12 col-md-6 col-lg-3">
+          <div class="card product-card">
+            <img src="calender 2.jpg" class="card-img-top" alt="Book journal">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">sheduling calender</h5>
+              <p class="price-tag mb-2">PKR 1,500</p>
+              <p class="card-text">A handy journal for students and organized note-taking.</p>
+              <button class="btn btn-custom mt-auto" data-bs-toggle="modal" data-bs-target="#productModal9">Read More</button>
+            </div>
+          </div>
+        </div>
+
+   <div class="col-12 col-md-6 col-lg-3">
+          <div class="card product-card">
+            <img src="calender 5.jpg" class="card-img-top" alt="Book journal">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">handy calender</h5>
+              <p class="price-tag mb-2">PKR 800</p>
+              <p class="card-text">A handy calender for students and organized note-taking.</p>
+              <button class="btn btn-custom mt-auto" data-bs-toggle="modal" data-bs-target="#productModal10">Read More</button>
+            </div>
+          </div>
+        </div>
+
+   <div class="col-12 col-md-6 col-lg-3">
+          <div class="card product-card">
+            <img src="calender 6.jpg" class="card-img-top" alt="Book journal">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">minimal calender</h5>
+              <p class="price-tag mb-2">PKR 1,900</p>
+              <p class="card-text">A minimal calender for everyone sheduling.</p>
+              <button class="btn btn-custom mt-auto" data-bs-toggle="modal" data-bs-target="#productModal11">Read More</button>
+            </div>
+          </div>
+        </div>
+
+   <div class="col-12 col-md-6 col-lg-3">
+          <div class="card product-card">
+            <img src="book 7.jpg" class="card-img-top" alt="Book journal">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">minimal jaurnal</h5>
+              <p class="price-tag mb-2">PKR 1,250</p>
+              <p class="card-text">A minimal journal for students.</p>
+              <button class="btn btn-custom mt-auto" data-bs-toggle="modal" data-bs-target="#productModal12">Read More</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- ===== Modals ===== -->
+
+  <!-- Modal 1 -->
+  <div class="modal fade" id="productModal1" tabindex="-1" aria-labelledby="productModal1Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="productModal1Label">Classic Diary</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <img src="book 1.jpg" class="img-fluid rounded mb-3" alt="Classic Diary">
+          <p><strong>Price:</strong> PKR 850</p>
+          <p><strong>Details:</strong> Premium paper quality, 200 pages, soft cover, and easy-to-carry size for daily use.</p>
+          <button class="btn btn-success w-100">Buy Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 2 -->
+  <div class="modal fade" id="productModal2" tabindex="-1" aria-labelledby="productModal2Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="productModal2Label">Premium Journal</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <img src="book 2.jpg" class="img-fluid rounded mb-3" alt="Premium Journal">
+          <p><strong>Price:</strong> PKR 1,250</p>
+          <p><strong>Details:</strong> Smooth paper quality, 250 pages, durable binding, and a stylish cover for writing and planning.</p>
+          <button class="btn btn-success w-100">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 3 -->
+  <div class="modal fade" id="productModal3" tabindex="-1" aria-labelledby="productModal3Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="productModal3Label">Desk Calendar</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <img src="calender 1.jpg" class="img-fluid rounded mb-3" alt="Desk Calendar">
+          <p><strong>Price:</strong> PKR 650</p>
+          <p><strong>Details:</strong> Monthly pages, clear date layout, strong base stand, and easy desk placement for home or office.</p>
+          <button class="btn btn-success w-100">Buy Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 4 -->
+  <div class="modal fade" id="productModal4" tabindex="-1" aria-labelledby="productModal4Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="productModal4Label">Planner Book</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <img src="book 4.jpg" class="img-fluid rounded mb-3" alt="Planner Book">
+          <p><strong>Price:</strong> PKR 1,100</p>
+          <p><strong>Details:</strong> 180 pages, high-quality paper, clean layout, and sections for goals, tasks, and schedules.</p>
+          <button class="btn btn-success w-100">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 5 -->
+  <div class="modal fade" id="productModal5" tabindex="-1" aria-labelledby="productModal5Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="productModal5Label">Hardcover Diary</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <img src="book 5.jpg" class="img-fluid rounded mb-3" alt="Hardcover Diary">
+          <p><strong>Price:</strong> PKR 950</p>
+          <p><strong>Details:</strong> 220 pages, sturdy hardcover, smooth writing pages, and a neat design for everyday journaling.</p>
+          <button class="btn btn-success w-100">Buy Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 6 -->
+  <div class="modal fade" id="productModal6" tabindex="-1" aria-labelledby="productModal6Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="productModal6Label">Spiral Notebook</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <img src="book 3.jpg" class="img-fluid rounded mb-3" alt="Spiral Notebook">
+          <p><strong>Price:</strong> PKR 780</p>
+          <p><strong>Details:</strong> 160 ruled pages, lightweight spiral binding, and a simple layout for notes and study work.</p>
+          <button class="btn btn-success w-100">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 7 -->
+  <div class="modal fade" id="productModal7" tabindex="-1" aria-labelledby="productModal7Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="productModal7Label">Wall Calendar</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <img src="calender 4.jpg" class="img-fluid rounded mb-3" alt="aesthetic Calendar">
+          <p><strong>Price:</strong> PKR 700</p>
+          <p><strong>Details:</strong> 12-month calendar, large date boxes, clear printing, and easy wall hanging design.</p>
+          <button class="btn btn-success w-100">Buy Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 8 -->
+  <div class="modal fade" id="productModal8" tabindex="-1" aria-labelledby="productModal8Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="productModal8Label">Study Journal</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <img src="calender 3.jpg" class="img-fluid rounded mb-3" alt="classic calender">
+          <p><strong>Price:</strong> PKR 1,300</p>
+          <p><strong>Details:</strong> 240 pages, premium paper, durable binding, and sections for study plans and daily tasks.</p>
+          <button class="btn btn-success w-100">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+   
+   <div class="modal fade" id="productModal9" tabindex="-1" aria-labelledby="productModal9Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="productModal9Label">sheduling calender</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <img src="calender 2.jpg" class="img-fluid rounded mb-3" alt="classic calender">
+          <p><strong>Price:</strong> PKR 1,700</p>
+          <p><strong>Details:</strong>A handy journal for students and organized note-taking. 240 pages, premium paper, durable binding, and sections for study plans and daily tasks.</p>
+          <button class="btn btn-success w-100">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+   <div class="modal fade" id="productModal10" tabindex="-1" aria-labelledby="productModal10Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="productModal10Label">handy calender</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <img src="calender 5.jpg" class="img-fluid rounded mb-3" alt="classic calender">
+          <p><strong>Price:</strong> PKR 800</p>
+          <p><strong>Details:</strong>A handy calender for students and organized note-taking. 240 pages, premium paper, durable binding, and sections for study plans and daily tasks.</p>
+          <button class="btn btn-success w-100">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+   <div class="modal fade" id="productModal11" tabindex="-1" aria-labelledby="productModal11Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="productModal11Label">minimal calender</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <img src="calender 6.jpg" class="img-fluid rounded mb-3" alt="classic calender">
+          <p><strong>Price:</strong> PKR 1,900</p>
+          <p><strong>Details:</strong>A minimal calender for everyone sheduling. 240 pages, premium paper, durable binding, and sections for study plans and daily tasks.</p>
+          <button class="btn btn-success w-100">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+   <div class="modal fade" id="productModal12" tabindex="-1" aria-labelledby="productModal12Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="productModal12Label">minimal Journal</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <img src="book 7.jpg" class="img-fluid rounded mb-3" alt="classic calender">
+          <p><strong>Price:</strong> PKR 1,250</p>
+          <p><strong>Details:</strong>A minimal journal for students 240 pages, premium paper, durable binding, and sections for study plans and daily tasks.</p>
+          <button class="btn btn-success w-100">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- ===== Footer ===== -->
+  <footer>
+    <div class="container text-center">
+      <p class="mb-0">2026 Diary & Calendar Hub. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS (Official CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
